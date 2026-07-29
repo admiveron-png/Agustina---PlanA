@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>Reintroducción FODMAP · Agustina</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<meta property="og:type"        content="website">
+<meta property="og:title"       content="Reintroducción FODMAP · Agustina">
+<meta property="og:description" content="Tu plan de reintroducción paso a paso">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --teal:#3d6e4a;--teal-dark:#2a5235;--teal-med:#4e8060;
+  --teal-light:#c6dece;--teal-xlight:#edf5f0;
+  --navy:#1e3d2a;--navy-dark:#142a1c;
+  --charcoal:#2d3a2d;--silver:#dde5dd;--silver-light:#f2f5f2;
+  --white:#ffffff;--bg:#f6f8f5;
+  --text:#22301f;--text-mid:#4a5e4a;--text-light:#8a9e8a;
+  --gold:#c9a961;--gold-soft:#e8dcc0;
+  --ok:#3fa05c;--mild:#d99b24;--bad:#c96a5f;
+  --shadow:0 4px 24px rgba(30,61,42,.10);
+  --shadow-sm:0 2px 12px rgba(30,61,42,.07);
+  --shadow-card:0 1px 3px rgba(30,61,42,.04),0 6px 22px rgba(30,61,42,.06);
+  --radius:20px;--radius-sm:14px;--radius-xs:10px;
+  --font-display:'Fraunces',Georgia,serif;
+  --font-body:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+}
+html{font-size:16px;background:var(--bg)}
+body{font-family:var(--font-body);color:var(--text);min-height:100vh;background:#f6f8f1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.bg-leaves{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bg-leaves .leaf{position:absolute}
+.bg-leaves .leaf-tr{top:-25px;right:-25px;width:225px;height:215px}
+.bg-leaves .leaf-lm{top:26%;left:-38px;width:150px;height:200px}
+.bg-leaves .leaf-bl{bottom:-15px;left:-22px;width:165px;height:245px}
+#app-header,#tab-bar,#main{position:relative;z-index:1}
+
+/* ══ HEADER ══ */
+#app-header{position:relative;z-index:100;background:transparent;overflow:visible;padding-bottom:2px}
+.header-inner{padding:24px 20px 6px;position:relative;z-index:3;display:flex;flex-direction:column}
+#app-header .fb-status-row{padding-left:2px}
+.header-eyebrow{font-family:var(--font-body);font-size:9.5px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;color:#4e7159;margin-bottom:9px}
+.header-greeting{font-family:var(--font-display);font-size:33px;font-weight:600;color:#13502b;line-height:1.02;letter-spacing:-1px;font-variation-settings:'opsz' 40}
+.header-greeting .accent{color:#13502b;font-weight:600}
+
+/* ══ TAB BAR ══ */
+#tab-bar{
+  position:sticky;top:0;z-index:99;background:#ffffff;
+  box-shadow:0 6px 24px rgba(40,70,50,.07);
+  padding:16px 12px 14px;margin:14px 16px 0;border-radius:22px;
+}
+.tabs{display:flex;gap:2px}
+.tab{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:5px 2px 3px;border:none;background:transparent;border-radius:var(--radius-sm);
+  cursor:pointer;transition:all .28s cubic-bezier(.4,0,.2,1);font-family:inherit;
+}
+.tab:active{transform:scale(.93)}
+.tab-icon-wrap{width:44px;height:44px;border-radius:13px;background:#f1f4f0;display:flex;align-items:center;justify-content:center;transition:all .3s cubic-bezier(.4,0,.2,1)}
+.tab-icon-wrap svg{width:20px;height:20px;color:#a8b8a8;transition:all .3s;stroke-width:2}
+.tab.active .tab-icon-wrap svg{color:#fff;stroke-width:2.2}
+.tab-label{font-size:10.5px;font-weight:600;color:#9aab9a;transition:all .25s;letter-spacing:.15px}
+.tab.active .tab-icon-wrap{background:linear-gradient(140deg,#4a8560,#3d6e4a);box-shadow:0 6px 16px rgba(61,110,74,.30);transform:translateY(-1px)}
+.tab.active .tab-icon-wrap svg{stroke:#fff}
+.tab.active .tab-label{color:#2c5238;font-weight:700}
+
+/* ══ MAIN ══ */
+#main{padding:16px 16px 56px}
+.section{display:none!important}.section[hidden]{display:none!important}.section.active{display:block!important}
+
+/* ══ CARDS ══ */
+.card{background:var(--white);border-radius:var(--radius);padding:18px;margin-bottom:13px;box-shadow:var(--shadow-card);border:1px solid rgba(30,61,42,.04)}
+.card-title{font-family:var(--font-display);font-size:16px;font-weight:600;color:var(--navy);margin-bottom:15px;display:flex;align-items:center;gap:9px;letter-spacing:-.3px}
+.card-sub{font-size:12px;color:var(--text-light);margin-top:-9px;margin-bottom:13px;line-height:1.5}
+
+/* ══ PROGRESS CARD ══ */
+.progress-card{background:#ffffff;border:1px solid rgba(30,61,42,.05);border-radius:24px;padding:22px 20px;margin:14px 16px 0;position:relative;overflow:hidden;z-index:4;box-shadow:0 6px 26px rgba(40,70,50,.08)}
+.progress-card-inner{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+.progress-circle-wrap{flex-shrink:0}
+.progress-circle{width:90px;height:90px}
+.prog-track{fill:none;stroke:#e8efe8;stroke-width:8}
+.prog-fill{fill:none;stroke:#8cbf9c;stroke-width:8;stroke-linecap:round;stroke-dasharray:251.2;transition:stroke-dashoffset .9s cubic-bezier(.4,0,.2,1)}
+.prog-pct{font-family:var(--font-display);font-size:22px;font-weight:600;fill:#2c4636;text-anchor:middle;dominant-baseline:middle}
+.progress-info{flex:1}
+.prog-title{font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#3d6e4a;margin-bottom:8px}
+.prog-msg{font-family:var(--font-display);font-size:21px;font-weight:600;color:#1a3a24;line-height:1.15;margin-bottom:14px;letter-spacing:-.5px}
+.prog-meta-title{font-size:12px;font-weight:700;color:#2c4636;letter-spacing:.1px;margin-bottom:4px}
+.prog-meta-text{font-size:13px;color:#717585;font-weight:500;line-height:1.45;margin-bottom:11px}
+
+/* ══ LIST HEADER ══ */
+.list-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.list-header-title{font-size:16px;font-weight:800;color:var(--navy);display:flex;align-items:center;gap:7px}
+.list-total-badge{background:var(--teal-xlight);color:var(--teal-dark);font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px}
+.list-sub{font-size:12px;color:var(--text-light);margin-bottom:14px;line-height:1.5}
+
+/* ══ WEEK CARDS (PLAN) ══ */
+.wk-row{background:var(--white);border-radius:var(--radius-sm);margin-bottom:8px;box-shadow:var(--shadow-card);overflow:hidden;border:1px solid rgba(30,61,42,.04)}
+.wk-row.is-now{border:1.5px solid var(--teal);box-shadow:0 6px 20px rgba(61,110,74,.16)}
+.wk-hdr{display:flex;align-items:center;gap:12px;padding:13px 14px;cursor:pointer;user-select:none;transition:background .15s}
+.wk-hdr:active{background:var(--teal-xlight)}
+.wk-icon{width:44px;height:44px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:22px}
+.ci-0{background:#FFF3E0}.ci-1{background:#E8F5E9}.ci-2{background:#E3F2FD}
+.ci-3{background:#FFF8E1}.ci-4{background:#F3E5F5}
+.wk-info{flex:1;min-width:0}
+.wk-num{font-size:9px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal);margin-bottom:2px}
+.wk-food{font-size:13.5px;font-weight:800;color:var(--navy);margin-bottom:2px;line-height:1.25}
+.wk-group{font-size:11.5px;color:var(--text-light)}
+.wk-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex-shrink:0}
+.wk-chevron{font-size:12px;color:var(--text-light);transition:transform .22s}
+.wk-chevron.open{transform:rotate(90deg)}
+.wk-body{display:none;border-top:1px solid var(--silver-light);padding:12px 14px 14px}
+.wk-body.open{display:block}
+.wk-tip{font-size:12px;color:var(--text-mid);line-height:1.6;background:var(--silver-light);border-radius:9px;padding:10px 12px;margin-bottom:11px;border-left:3px solid var(--gold)}
+.now-pill{background:linear-gradient(140deg,#4a8560,#3d6e4a);color:#fff;font-size:9px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+.badge{font-size:10px;font-weight:800;padding:3px 9px;border-radius:99px;white-space:nowrap;letter-spacing:.2px}
+.b-pending{background:var(--silver-light);color:var(--text-light)}
+.b-progress{background:#e9f0fb;color:#2d5c9e}
+.b-ok{background:#dff0e0;color:#1a4a1a}
+.b-partial{background:#fdf0d8;color:#6a4a00}
+.b-no{background:#fbe4e1;color:#8a2c22}
+.b-opt{background:#f1ecf8;color:#5b3d8a}
+
+/* ══ DOSE STEPS ══ */
+.dose-step{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--silver-light)}
+.dose-step:last-child{border-bottom:none}
+.dose-n{width:26px;height:26px;border-radius:50%;background:var(--teal-xlight);color:var(--teal-dark);font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.dose-n.d-ok{background:var(--ok);color:#fff}
+.dose-n.d-mild{background:var(--mild);color:#fff}
+.dose-n.d-bad{background:var(--bad);color:#fff}
+.dose-day{font-size:9px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--teal);margin-bottom:2px}
+.dose-txt{font-size:13px;font-weight:700;color:var(--text);line-height:1.3}
+.dose-meta{font-size:11px;color:var(--text-light);margin-top:2px}
+.wash-box{background:var(--teal-xlight);border-radius:var(--radius-sm);padding:11px 12px;margin-top:10px}
+.wash-lbl{font-size:9px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;color:var(--teal-dark);margin-bottom:4px}
+.wash-txt{font-size:11.5px;line-height:1.6;color:var(--text-mid)}
+
+/* ══ WEEK NAV ══ */
+.wknav{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--white);border-radius:var(--radius-sm);padding:9px 10px;margin-bottom:12px;box-shadow:var(--shadow-card);border:1px solid rgba(30,61,42,.04)}
+.wknav-btn{width:34px;height:34px;border-radius:10px;border:none;background:var(--silver-light);color:var(--navy);font-size:15px;font-weight:800;cursor:pointer;font-family:inherit;flex-shrink:0}
+.wknav-btn:disabled{opacity:.35}
+.wknav-btn:active{transform:scale(.93)}
+.wknav-mid{flex:1;text-align:center;min-width:0}
+.wknav-t{font-size:9px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal);margin-bottom:1px}
+.wknav-s{font-size:13.5px;font-weight:800;color:var(--navy);line-height:1.2}
+.wknav-d{font-size:10.5px;color:var(--text-light);margin-top:2px}
+
+/* ══ DAY REGISTRO ══ */
+.dcard{background:var(--white);border-radius:var(--radius);margin-bottom:11px;box-shadow:var(--shadow-card);border:1px solid rgba(30,61,42,.04);overflow:hidden}
+.dcard.done-ok{border-left:4px solid var(--ok)}
+.dcard.done-mild{border-left:4px solid var(--mild)}
+.dcard.done-bad{border-left:4px solid var(--bad)}
+.dcard-hdr{padding:14px 16px 0;display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.dcard-day{font-size:9px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--teal);margin-bottom:3px}
+.dcard-dose{font-family:var(--font-display);font-size:17px;font-weight:600;color:var(--navy);letter-spacing:-.3px;line-height:1.15}
+.dcard-date{font-size:10.5px;color:var(--text-light);margin-top:3px}
+.dcard-body{padding:13px 16px 16px}
+.slabel{font-size:11px;font-weight:800;color:var(--navy);margin-bottom:9px;letter-spacing:.2px;text-transform:uppercase}
+.tol-row{display:flex;gap:8px}
+.tol-btn{flex:1;padding:12px 4px;border-radius:var(--radius-sm);border:2.5px solid var(--silver-light);background:var(--white);text-align:center;cursor:pointer;transition:all .2s;font-family:inherit}
+.tol-btn:active{transform:scale(.97)}
+.tol-face{display:block;margin:0 auto 6px;width:30px;height:30px}
+.tol-btn{color:#b8c4b8}
+.tol-btn.sel-ok{color:var(--ok)}
+.tol-btn.sel-mild{color:var(--mild)}
+.tol-btn.sel-bad{color:var(--bad)}
+.tol-lbl{font-size:10.5px;font-weight:800;color:var(--text-mid);line-height:1.25;display:block}
+.tol-btn.sel-ok{border-color:var(--ok);background:#eef8f0}
+.tol-btn.sel-mild{border-color:var(--mild);background:#fdf6e6}
+.tol-btn.sel-bad{border-color:var(--bad);background:#fdefed}
+.tol-btn.sel-ok .tol-lbl{color:#1a6a34}
+.tol-btn.sel-mild .tol-lbl{color:#7a5500}
+.tol-btn.sel-bad .tol-lbl{color:#8a2c22}
+.sym-grid{display:flex;flex-wrap:wrap;gap:6px}
+.sym-chip{padding:7px 13px;border-radius:99px;border:1.5px solid var(--silver);background:var(--white);font-family:inherit;font-size:11.5px;font-weight:600;color:var(--text-mid);cursor:pointer;transition:all .18s}
+.sym-chip:active{transform:scale(.95)}
+.sym-chip.on{background:#fdefed;border-color:var(--bad);color:#8a2c22;font-weight:700}
+.notes-area{width:100%;padding:11px 13px;border:2px solid var(--silver-light);border-radius:var(--radius-sm);font-family:inherit;font-size:13px;color:var(--text);background:var(--white);resize:none;outline:none;min-height:64px}
+.notes-area:focus{border-color:var(--teal)}
+.wash-days{display:flex;gap:7px}
+.wash-day{flex:1;border-radius:var(--radius-xs);border:2px solid var(--silver-light);background:var(--white);padding:9px 2px;text-align:center;cursor:pointer;transition:all .18s;font-family:inherit}
+.wash-day:active{transform:scale(.95)}
+.wash-day .wd-n{font-size:12.5px;font-weight:800;color:var(--text-mid)}
+.wash-day .wd-c{font-size:12px;color:var(--silver);font-weight:900;margin-top:2px}
+.wash-day.on{background:var(--teal-xlight);border-color:var(--teal)}
+.wash-day.on .wd-n{color:var(--teal-dark)}
+.wash-day.on .wd-c{color:var(--teal)}
+
+/* ══ RESULTADOS ══ */
+.mtable{width:100%;border-collapse:separate;border-spacing:0 6px}
+.mtable th{font-size:9px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--teal-dark);padding:0 3px 4px;text-align:center}
+.mtable th:first-child{text-align:left;padding-left:2px}
+.mtable td{vertical-align:middle;padding:0 3px}
+.mt-food{font-size:11.5px;font-weight:700;color:var(--navy);line-height:1.25}
+.mt-wk{font-size:9px;font-weight:800;color:var(--text-light);letter-spacing:.5px;text-transform:uppercase;margin-bottom:1px}
+.mt-cell{width:30px;height:30px;border-radius:9px;margin:auto;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;background:var(--silver-light);color:var(--silver)}
+.mt-cell.c-ok{background:#dff0e0;color:#1a6a34}
+.mt-cell.c-mild{background:#fdf0d8;color:#8a6010}
+.mt-cell.c-bad{background:#fbe4e1;color:#8a2c22}
+.mt-cell.c-na{background:transparent;color:#cfd8cf;font-size:11px}
+.verdict{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--silver-light)}
+.verdict:last-child{border-bottom:none}
+.v-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.v-food{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:2px;line-height:1.25}
+.v-txt{font-size:11.5px;color:var(--text-mid);line-height:1.5}
+.export-bar{background:linear-gradient(135deg,var(--navy-dark),var(--navy));border-radius:var(--radius-sm);padding:13px 15px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.export-info{color:rgba(255,255,255,.8);font-size:12px;line-height:1.45}
+.export-info strong{color:#fff;display:block;font-size:13px;margin-bottom:2px}
+.btn-export{background:linear-gradient(140deg,#4e8060,#3d6e4a);color:#fff;border:none;border-radius:10px;padding:10px 15px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;flex-shrink:0;box-shadow:0 4px 12px rgba(61,110,74,.28)}
+.btn-export:active{transform:scale(.96)}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat-box{border-radius:var(--radius-sm);padding:14px 6px;text-align:center}
+.stat-si{background:linear-gradient(135deg,#e8f4e8,#d4ead4)}
+.stat-poco{background:linear-gradient(135deg,#fdf5e0,#f5ead0)}
+.stat-nada{background:linear-gradient(135deg,#fdf0ee,#f5ddd8)}
+.stat-n{font-size:26px;font-weight:900;color:var(--navy)}
+.stat-l{font-size:10px;color:var(--text-mid);margin-top:2px;font-weight:600}
+
+/* ══ GUÍA ══ */
+.gtab-bar{display:flex;gap:6px;margin-bottom:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.gtab-bar::-webkit-scrollbar{display:none}
+.gtab{padding:8px 16px;border-radius:99px;background:var(--white);color:var(--navy);border:1.5px solid var(--silver);font-family:inherit;font-size:11.5px;font-weight:700;cursor:pointer;white-space:nowrap;transition:all .2s}
+.gtab.active{background:var(--teal);color:#fff;border-color:var(--teal);box-shadow:0 3px 10px rgba(61,110,74,.35)}
+.gsec{display:none}.gsec.active{display:block}
+.fsec-title{font-size:11px;font-weight:700;color:var(--teal-dark);padding:0 0 0 11px;background:transparent;border-left:2.5px solid var(--gold);margin:16px 0 9px;letter-spacing:.6px;text-transform:uppercase}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px}
+.tag{padding:5px 12px;border-radius:99px;font-size:11px;font-weight:600;letter-spacing:.1px}
+.tok{background:#dff0e0;color:#1a4a1a}.tamb{background:#fdf0d8;color:#6a4a00}.tbad{background:#fbe4e1;color:#8a2c22}
+.tip{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid rgba(30,61,42,.06);font-size:13px;color:var(--text-mid);line-height:1.6}
+.tip:last-child{border-bottom:none}
+.tip-icon{flex-shrink:0;font-size:14px;margin-top:1px}
+.mpstep{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid var(--silver-light)}
+.mpstep:last-child{border-bottom:none}
+.stepn{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-dark));color:#fff;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.steptitle{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:3px}
+.stepdesc{font-size:12px;color:var(--text-mid);line-height:1.55}
+.quote-box{background:linear-gradient(140deg,#1a3320,#22482e);border-radius:var(--radius);padding:20px 22px;margin-bottom:13px;box-shadow:0 8px 28px rgba(26,51,32,.24);position:relative;overflow:hidden}
+.quote-box::before{content:'"';position:absolute;top:-14px;left:14px;font-family:var(--font-display);font-size:78px;color:rgba(201,169,97,.16);line-height:1;pointer-events:none}
+.quote-text{font-family:var(--font-display);font-size:14.5px;color:rgba(255,255,255,.92);line-height:1.62;font-weight:400;position:relative;z-index:1}
+.quote-author{font-size:10px;font-weight:600;color:var(--gold);margin-top:11px;letter-spacing:1.4px;text-transform:uppercase;position:relative;z-index:1}
+.warn-box{background:#fff8e8;border-radius:9px;padding:11px 13px;font-size:12px;color:#6a4a00;line-height:1.6}
+.coll-hdr{display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.coll-arr{font-size:11px;color:var(--text-light);transition:transform .2s}
+.coll-arr.open{transform:rotate(180deg)}
+.coll-body{display:none;margin-top:11px}
+.coll-body.open{display:block}
+
+/* ══ BUTTONS ══ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:13px 20px;border:none;border-radius:var(--radius-sm);font-family:inherit;font-size:13.5px;font-weight:600;letter-spacing:.2px;cursor:pointer;transition:all .25s cubic-bezier(.4,0,.2,1)}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(140deg,#4e8060,#2f5c3e);color:#fff;box-shadow:0 5px 18px rgba(61,110,74,.30)}
+.btn-ghost{background:var(--silver-light);color:var(--navy);border:1.5px solid var(--silver)}
+.btn-danger{background:#fde8e8;color:#a02020;border:1.5px solid #f5c0c0}
+.btn-block{width:100%;margin-top:6px}
+.btn-sm{padding:8px 14px;font-size:12px;border-radius:8px}
+.seg-label{font-size:11px;font-weight:700;color:var(--navy);margin-bottom:5px}
+.seg-input{width:100%;padding:10px 12px;border:2px solid var(--silver);border-radius:var(--radius-xs);font-family:inherit;font-size:14px;color:var(--text);background:var(--white);outline:none;transition:border-color .2s}
+.seg-input:focus{border-color:var(--teal)}
+.reset-link{text-align:center;padding:14px;color:var(--text-light);font-size:12.5px;cursor:pointer;display:block;font-weight:600}
+.reset-link:active{color:var(--teal-dark)}
+
+/* ══ EMPTY ══ */
+.empty{text-align:center;padding:30px 12px;color:var(--text-light)}
+.empty .ei{font-size:36px;margin-bottom:9px}
+.empty p{font-size:12.5px;line-height:1.55}
+
+/* ══ TOAST ══ */
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(100px);background:var(--charcoal);color:#fff;padding:11px 24px;border-radius:99px;font-size:13px;font-weight:700;z-index:999;transition:transform .3s;white-space:nowrap;pointer-events:none;box-shadow:var(--shadow)}
+#toast.show{transform:translateX(-50%) translateY(0)}
+
+/* ══ MODAL ══ */
+#modal-overlay{display:none;position:fixed;inset:0;background:rgba(28,54,72,.55);z-index:500;align-items:center;justify-content:center;padding:20px}
+#modal-overlay.show{display:flex}
+#modal-box{background:var(--white);border-radius:var(--radius);padding:22px;max-width:320px;width:100%;box-shadow:var(--shadow)}
+.modal-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.modal-text{font-size:13px;color:var(--text-mid);margin-bottom:18px;line-height:1.5}
+.modal-actions{display:flex;gap:8px}
+
+/* ══ FIREBASE SYNC ══ */
+.fb-status-row{display:flex;align-items:center;gap:8px;margin-top:14px;margin-bottom:6px}
+.fb-status-pill{width:7px;height:7px;border-radius:50%;flex-shrink:0;transition:background .35s ease;animation:fbPulse 2s ease-in-out infinite}
+.fb-status-label{font-size:11px;font-weight:500;letter-spacing:.2px;color:#6a7d6e;transition:color .35s ease}
+@keyframes fbPulse{0%,100%{box-shadow:0 0 0 0 var(--fb-glow,rgba(93,163,108,.42))}50%{box-shadow:0 0 0 5px rgba(0,0,0,0)}}
+.fb-off{background:#9db3a2;--fb-glow:rgba(157,179,162,.45)}
+.fb-connecting{background:var(--gold);--fb-glow:rgba(201,169,97,.45)}
+.fb-ok{background:#3fa05c;--fb-glow:rgba(63,160,92,.45)}
+.fb-error{background:#c96a5f;--fb-glow:rgba(201,106,95,.45)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<!-- MODAL -->
+<div id="modal-overlay">
+  <div id="modal-box">
+    <div class="modal-title" id="modal-title">Confirmar</div>
+    <div class="modal-text" id="modal-text"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" style="flex:1" onclick="closeModal()">Cancelar</button>
+      <button class="btn btn-danger" style="flex:1" id="modal-confirm">Confirmar</button>
+    </div>
+  </div>
+</div>
+<div class="bg-leaves" aria-hidden="true">
+  <svg class="leaf leaf-tr" viewBox="0 0 260 250">
+    <g stroke="#b8c6ac" fill="#c8d4bd" fill-opacity="0.5" stroke-width="0.9" stroke-opacity="0.55">
+      <path d="M248,10 Q220,58 168,105" fill="none" stroke-width="1.2"/>
+      <ellipse cx="237" cy="24" rx="15.0" ry="7.5" transform="rotate(80 237 24)"/>
+      <ellipse cx="239" cy="26" rx="13.5" ry="7.5" transform="rotate(168 239 26)"/>
+      <ellipse cx="225" cy="37" rx="14.3" ry="7.1" transform="rotate(80 225 37)"/>
+      <ellipse cx="228" cy="40" rx="12.9" ry="7.1" transform="rotate(168 228 40)"/>
+      <ellipse cx="214" cy="51" rx="13.5" ry="6.8" transform="rotate(80 214 51)"/>
+      <ellipse cx="216" cy="53" rx="12.2" ry="6.8" transform="rotate(168 216 53)"/>
+      <ellipse cx="202" cy="64" rx="12.8" ry="6.4" transform="rotate(80 202 64)"/>
+      <ellipse cx="205" cy="67" rx="11.5" ry="6.4" transform="rotate(168 205 67)"/>
+      <ellipse cx="191" cy="78" rx="12.1" ry="6.0" transform="rotate(80 191 78)"/>
+      <ellipse cx="193" cy="80" rx="10.9" ry="6.0" transform="rotate(168 193 80)"/>
+      <ellipse cx="179" cy="91" rx="11.3" ry="5.7" transform="rotate(80 179 91)"/>
+      <ellipse cx="182" cy="94" rx="10.2" ry="5.7" transform="rotate(168 182 94)"/>
+      <path d="M250,42 Q232,76 190,110" fill="none" stroke-width="1.2"/>
+      <ellipse cx="238" cy="56" rx="11.4" ry="5.7" transform="rotate(81 238 56)"/>
+      <ellipse cx="240" cy="58" rx="10.3" ry="5.7" transform="rotate(169 240 58)"/>
+      <ellipse cx="226" cy="69" rx="10.9" ry="5.4" transform="rotate(81 226 69)"/>
+      <ellipse cx="228" cy="72" rx="9.8" ry="5.4" transform="rotate(169 228 72)"/>
+      <ellipse cx="214" cy="83" rx="10.3" ry="5.2" transform="rotate(81 214 83)"/>
+      <ellipse cx="216" cy="85" rx="9.3" ry="5.2" transform="rotate(169 216 85)"/>
+      <ellipse cx="202" cy="96" rx="9.8" ry="4.9" transform="rotate(81 202 96)"/>
+      <ellipse cx="204" cy="99" rx="8.8" ry="4.9" transform="rotate(169 204 99)"/>
+    </g>
+  </svg>
+  <svg class="leaf leaf-lm" viewBox="0 0 180 240">
+    <g stroke="#bccab0" fill="#cfdac6" fill-opacity="0.38" stroke-width="0.8" stroke-opacity="0.42">
+      <path d="M-5,95 Q44,135 70,175" fill="none" stroke-width="1.2"/>
+      <ellipse cx="8" cy="108" rx="12.9" ry="6.4" transform="rotate(-3 8 108)"/>
+      <ellipse cx="10" cy="111" rx="11.6" ry="6.4" transform="rotate(85 10 111)"/>
+      <ellipse cx="20" cy="122" rx="12.2" ry="6.1" transform="rotate(-3 20 122)"/>
+      <ellipse cx="22" cy="124" rx="11.0" ry="6.1" transform="rotate(85 22 124)"/>
+      <ellipse cx="32" cy="135" rx="11.6" ry="5.8" transform="rotate(-3 32 135)"/>
+      <ellipse cx="35" cy="138" rx="10.4" ry="5.8" transform="rotate(85 35 138)"/>
+      <ellipse cx="45" cy="148" rx="11.0" ry="5.5" transform="rotate(-3 45 148)"/>
+      <ellipse cx="48" cy="151" rx="9.9" ry="5.5" transform="rotate(85 48 151)"/>
+      <ellipse cx="58" cy="162" rx="10.3" ry="5.2" transform="rotate(-3 58 162)"/>
+      <ellipse cx="60" cy="164" rx="9.3" ry="5.2" transform="rotate(85 60 164)"/>
+    </g>
+  </svg>
+  <svg class="leaf leaf-bl" viewBox="0 0 180 270">
+    <g stroke="#bccab0" fill="#ccd8c3" fill-opacity="0.42" stroke-width="0.8" stroke-opacity="0.5">
+      <path d="M8,250 Q61,208 90,165" fill="none" stroke-width="1.2"/>
+      <ellipse cx="20" cy="238" rx="14.3" ry="7.2" transform="rotate(-96 20 238)"/>
+      <ellipse cx="22" cy="240" rx="12.9" ry="7.2" transform="rotate(-8 22 240)"/>
+      <ellipse cx="31" cy="226" rx="13.6" ry="6.8" transform="rotate(-96 31 226)"/>
+      <ellipse cx="34" cy="228" rx="12.2" ry="6.8" transform="rotate(-8 34 228)"/>
+      <ellipse cx="43" cy="214" rx="12.9" ry="6.5" transform="rotate(-96 43 214)"/>
+      <ellipse cx="46" cy="216" rx="11.6" ry="6.5" transform="rotate(-8 46 216)"/>
+      <ellipse cx="55" cy="201" rx="12.2" ry="6.1" transform="rotate(-96 55 201)"/>
+      <ellipse cx="57" cy="204" rx="11.0" ry="6.1" transform="rotate(-8 57 204)"/>
+      <ellipse cx="67" cy="189" rx="11.5" ry="5.8" transform="rotate(-96 67 189)"/>
+      <ellipse cx="69" cy="192" rx="10.3" ry="5.8" transform="rotate(-8 69 192)"/>
+      <ellipse cx="78" cy="177" rx="10.8" ry="5.4" transform="rotate(-96 78 177)"/>
+      <ellipse cx="81" cy="180" rx="9.7" ry="5.4" transform="rotate(-8 81 180)"/>
+      <path d="M-8,222 Q36,188 55,155" fill="none" stroke-width="1.2"/>
+      <ellipse cx="5" cy="209" rx="11.2" ry="5.6" transform="rotate(-97 5 209)"/>
+      <ellipse cx="7" cy="211" rx="10.0" ry="5.6" transform="rotate(-9 7 211)"/>
+      <ellipse cx="17" cy="195" rx="10.6" ry="5.3" transform="rotate(-97 17 195)"/>
+      <ellipse cx="20" cy="198" rx="9.5" ry="5.3" transform="rotate(-9 20 198)"/>
+      <ellipse cx="30" cy="182" rx="10.1" ry="5.0" transform="rotate(-97 30 182)"/>
+      <ellipse cx="32" cy="184" rx="9.1" ry="5.0" transform="rotate(-9 32 184)"/>
+      <ellipse cx="42" cy="168" rx="9.5" ry="4.8" transform="rotate(-97 42 168)"/>
+      <ellipse cx="45" cy="171" rx="8.6" ry="4.8" transform="rotate(-9 45 171)"/>
+    </g>
+  </svg>
+</div>
+<div id="app-header">
+  <div class="header-inner">
+    <div class="header-eyebrow">Reintroducción FODMAP</div>
+    <div class="header-greeting">Hola, <span class="accent" id="hdr-name">Paciente</span></div>
+    <div class="fb-status-row">
+      <span id="fb-status" class="fb-status-pill fb-off"></span>
+      <span id="fb-status-label" class="fb-status-label">Guardando en este dispositivo</span>
+    </div>
+  </div>
+</div>
+
+<!-- PROGRESS CARD -->
+<div class="progress-card">
+  <div class="progress-card-inner">
+    <div class="progress-circle-wrap">
+      <svg class="progress-circle" viewBox="0 0 100 100">
+        <circle class="prog-track" cx="50" cy="50" r="40"/>
+        <circle class="prog-fill" id="prog-circle" cx="50" cy="50" r="40" transform="rotate(-90 50 50)" style="stroke-dashoffset:251.2"/>
+        <text class="prog-pct" id="prog-pct-text" x="50" y="50">0%</text>
+      </svg>
+    </div>
+    <div class="progress-info">
+      <div class="prog-title">Avance del protocolo</div>
+      <div class="prog-msg" id="prog-msg">¡Empezamos! 🌱</div>
+      <div class="prog-meta">
+        <div class="prog-meta-title" id="prog-meta-title">Semana 1 · Manzana / Pera</div>
+        <div class="prog-meta-text" id="prog-meta-text">Probamos un grupo por semana y anotamos cómo te sentís</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TAB BAR -->
+<div id="tab-bar">
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('plan',this)">
+      <div class="tab-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+      </div>
+      <span class="tab-label">Plan</span>
+    </button>
+    <button class="tab" onclick="showTab('registro',this)">
+      <div class="tab-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <span class="tab-label">Registro</span>
+    </button>
+    <button class="tab" onclick="showTab('resultados',this)">
+      <div class="tab-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="3" y1="20" x2="21" y2="20"/></svg>
+      </div>
+      <span class="tab-label">Resultados</span>
+    </button>
+    <button class="tab" onclick="showTab('guia',this)">
+      <div class="tab-icon-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6s1.5-2 5-2 5 2 5 2v14s-1.5-1-5-1-5 1-5 1V6z"/><path d="M12 6s1.5-2 5-2 5 2 5 2v14s-1.5-1-5-1-5 1-5 1V6z"/></svg>
+      </div>
+      <span class="tab-label">Guía</span>
+    </button>
+  </div>
+</div>
+
+<div id="main">
+
+<!-- ══ PLAN ══ -->
+<div id="sec-plan" class="section active">
+
+  <div class="card">
+    <div class="card-title">📅 Fecha de inicio</div>
+    <div class="card-sub">Marcá el día en que arrancás la Semana 1. Con eso la app calcula sola en qué día de prueba estás.</div>
+    <div style="display:flex;gap:10px;align-items:flex-end">
+      <div style="flex:1">
+        <div class="seg-label">Primer día de la Semana 1</div>
+        <input class="seg-input" type="date" id="start-input" style="font-size:13px">
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="saveStart()">Guardar</button>
+    </div>
+    <div id="start-display" style="display:none;margin-top:10px;background:var(--teal-xlight);padding:9px 12px;border-radius:9px;font-size:13px;font-weight:700;color:var(--teal-dark);justify-content:space-between;align-items:center">
+      <span id="start-val"></span>
+      <button onclick="editStart()" style="background:none;border:none;font-size:12px;color:var(--text-light);cursor:pointer;font-family:inherit">✏️ Editar</button>
+    </div>
+  </div>
+
+  <div class="list-header">
+    <div class="list-header-title">🗂 Las 7 semanas</div>
+    <div class="list-total-badge" id="plan-total-badge">0 / 7</div>
+  </div>
+  <div class="list-sub">Un grupo FODMAP por semana. Días 1, 2 y 3 se prueba la porción; el resto de la semana volvés a la dieta baja en FODMAP.</div>
+
+  <div id="week-list"></div>
+
+  <div class="card" style="margin-top:6px">
+    <div class="card-title">🧭 Cómo se lee cada semana</div>
+    <div class="dose-step"><div class="dose-n">1</div><div><div class="dose-txt">Día 1 · porción chica</div><div class="dose-meta">Si aparecen síntomas fuertes, no hace falta seguir con las porciones más grandes.</div></div></div>
+    <div class="dose-step"><div class="dose-n">2</div><div><div class="dose-txt">Día 2 · porción mediana</div><div class="dose-meta">Se prueba solo si el día 1 salió bien o con molestias leves.</div></div></div>
+    <div class="dose-step"><div class="dose-n">3</div><div><div class="dose-txt">Día 3 · porción grande</div><div class="dose-meta">Confirma cuánto tolerás de ese alimento.</div></div></div>
+    <div class="wash-box">
+      <div class="wash-lbl">Días 4 a 7 · lavado</div>
+      <div class="wash-txt">Volvés a la dieta baja en FODMAP para que el intestino se limpie antes del próximo grupo. Si quedaron síntomas, esperá a estar sin molestias para empezar la semana siguiente.</div>
+    </div>
+  </div>
+
+  <div class="reset-link" onclick="confirmReset()">↺ Reiniciar todo el registro</div>
+</div>
+
+<!-- ══ REGISTRO ══ -->
+<div id="sec-registro" class="section" style="display:none" hidden>
+  <div class="wknav">
+    <button class="wknav-btn" id="wk-prev" onclick="navWeek(-1)">‹</button>
+    <div class="wknav-mid">
+      <div class="wknav-t" id="wknav-t">Semana 1</div>
+      <div class="wknav-s" id="wknav-s">Manzana / Pera</div>
+      <div class="wknav-d" id="wknav-d"></div>
+    </div>
+    <button class="wknav-btn" id="wk-next" onclick="navWeek(1)">›</button>
+  </div>
+
+  <div id="reg-tip"></div>
+  <div id="reg-days"></div>
+
+  <div class="card">
+    <div class="card-title">🌿 Días de lavado</div>
+    <div class="card-sub">Marcá los días en que mantuviste la dieta baja en FODMAP después de la prueba.</div>
+    <div class="wash-days" id="wash-days"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📝 Notas de la semana</div>
+    <textarea class="notes-area" id="wk-notes" placeholder="Algo para contarle a tu nutricionista: estrés, medicación, cambios de rutina, ciclo menstrual..." oninput="saveWeekNotes()"></textarea>
+  </div>
+</div>
+
+<!-- ══ RESULTADOS ══ -->
+<div id="sec-resultados" class="section" style="display:none" hidden>
+
+  <div class="card">
+    <div class="card-title">📊 Resumen de tolerancia</div>
+    <div class="stats-grid">
+      <div class="stat-box stat-si"><div class="stat-n" id="s-ok">0</div><div class="stat-l">Sin síntomas 🙂</div></div>
+      <div class="stat-box stat-poco"><div class="stat-n" id="s-mild">0</div><div class="stat-l">Leves 😐</div></div>
+      <div class="stat-box stat-nada"><div class="stat-n" id="s-bad">0</div><div class="stat-l">Marcados 🙁</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🗺 Mapa de la reintroducción</div>
+    <div class="card-sub">Cada columna es una porción: chica, mediana y grande.</div>
+    <div id="matrix"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">✅ Conclusión por grupo</div>
+    <div id="verdicts"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📈 Síntomas más frecuentes</div>
+    <div id="sym-ranking"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">📚 Detalle de registros</div>
+    <div class="export-bar">
+      <div class="export-info"><strong>&#x1F4E4; Exportar informe completo</strong>PDF con tolerancias, síntomas y conclusiones</div>
+      <button class="btn-export" onclick="exportPDF()">&#x1F4C4; Descargar PDF</button>
+    </div>
+    <div id="detail-list"></div>
+  </div>
+</div>
+
+<!-- ══ GUÍA ══ -->
+<div id="sec-guia" class="section" style="display:none" hidden>
+  <div class="gtab-bar">
+    <button class="gtab active" onclick="showGtab('g-como',this)">&#x1F9ED; Cómo funciona</button>
+    <button class="gtab" onclick="showGtab('g-durante',this)">&#x1F957; Durante la semana</button>
+    <button class="gtab" onclick="showGtab('g-sintomas',this)">&#x1FA79; Síntomas</button>
+    <button class="gtab" onclick="showGtab('g-despues',this)">&#x1F331; Después</button>
+  </div>
+
+  <div class="gsec active" id="g-como">
+    <div class="quote-box">
+      <div class="quote-text">La dieta baja en FODMAP no es para toda la vida. La reintroducción es la parte más importante: sirve para descubrir qué podés volver a comer y en qué cantidad.</div>
+      <div class="quote-author">— Tu plan de reintroducción</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🧭 El método, paso a paso</div>
+      <div class="mpstep"><div class="stepn">1</div><div><div class="steptitle">Un grupo por semana</div><div class="stepdesc">Se prueba de a un tipo de FODMAP para saber con certeza qué te cae mal. Nunca dos grupos en la misma semana.</div></div></div>
+      <div class="mpstep"><div class="stepn">2</div><div><div class="steptitle">Tres porciones crecientes</div><div class="stepdesc">Día 1 chica, día 2 mediana, día 3 grande. Así se encuentra tu límite, no solo si tolerás o no.</div></div></div>
+      <div class="mpstep"><div class="stepn">3</div><div><div class="steptitle">Registrás cómo te sentís</div><div class="stepdesc">Anotá el mismo día, sin dejarlo para después. Vale también anotar el día siguiente si algo aparece más tarde.</div></div></div>
+      <div class="mpstep"><div class="stepn">4</div><div><div class="steptitle">Días 4 a 7 de lavado</div><div class="stepdesc">Volvés a la dieta baja en FODMAP para arrancar la semana siguiente sin síntomas arrastrados.</div></div></div>
+      <div class="mpstep"><div class="stepn">5</div><div><div class="steptitle">Se repite 7 veces</div><div class="stepdesc">Al final tenés tu mapa personal: qué alimentos volvieron a tu mesa y en qué cantidad.</div></div></div>
+      <div class="warn-box" style="margin-top:12px">⚠️ Si aparecen síntomas muy fuertes, suspendé la prueba de ese grupo, volvé a la dieta baja en FODMAP y avisale a tu nutricionista. No hace falta llegar a la porción grande.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">📐 Reglas de oro</div>
+      <div class="tip"><span class="tip-icon">1️⃣</span>Un solo alimento por semana. Si la semana ofrece varias opciones, elegí <b>una sola</b> y mantenela.</div>
+      <div class="tip"><span class="tip-icon">🍽</span>Probá el alimento <b>solo</b>, sin combinarlo con otros FODMAP el mismo día.</div>
+      <div class="tip"><span class="tip-icon">⏰</span>Siempre en el <b>mismo momento del día</b> (por ejemplo el almuerzo) para poder comparar.</div>
+      <div class="tip"><span class="tip-icon">🚫</span>El resto de la semana <b>no</b> se agregan alimentos nuevos.</div>
+      <div class="tip"><span class="tip-icon">🤒</span>Si estás con gastroenteritis, mucho estrés o antibióticos, <b>posponé</b> la prueba.</div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g-durante">
+    <div class="card">
+      <div class="card-title">🥗 Base baja en FODMAP</div>
+      <div class="card-sub">Lo que se mantiene todos los días, también en los días de prueba.</div>
+      <div class="fsec-title">✅ Elegí libremente</div>
+      <div class="tags"><span class="tag tok">Zapallito</span><span class="tag tok">Zanahoria</span><span class="tag tok">Chaucha</span><span class="tag tok">Pepino</span><span class="tag tok">Tomate</span><span class="tag tok">Lechuga · rúcula</span><span class="tag tok">Espinaca</span><span class="tag tok">Berenjena</span><span class="tag tok">Papa · batata</span><span class="tag tok">Arroz</span><span class="tag tok">Quinoa</span><span class="tag tok">Avena</span><span class="tag tok">Maíz · polenta</span><span class="tag tok">Carne · pollo · pescado</span><span class="tag tok">Huevo</span><span class="tag tok">Queso duro</span><span class="tag tok">Leche sin lactosa</span><span class="tag tok">Banana firme</span><span class="tag tok">Frutilla</span><span class="tag tok">Naranja · mandarina</span><span class="tag tok">Kiwi</span><span class="tag tok">Ananá</span><span class="tag tok">Aceite de oliva</span><span class="tag tok">Nueces · almendras (puñado)</span></div>
+      <div class="fsec-title">🚫 Fuera durante el protocolo</div>
+      <div class="tags"><span class="tag tbad">Cebolla · ajo</span><span class="tag tbad">Trigo (pan · fideos)</span><span class="tag tbad">Legumbres</span><span class="tag tbad">Leche · yogur común</span><span class="tag tbad">Manzana · pera</span><span class="tag tbad">Durazno · ciruela · cereza</span><span class="tag tbad">Palta (más de 1/8)</span><span class="tag tbad">Miel · JMAF</span><span class="tag tbad">Edulcorantes en "-ol"</span><span class="tag tbad">Coliflor · repollo</span><span class="tag tbad">Espárragos · alcaucil</span></div>
+      <div class="warn-box" style="margin-top:12px">💡 Para el sabor sin cebolla ni ajo: aceite saborizado con ajo (el FODMAP no pasa al aceite), parte verde de la cebolla de verdeo, puerro solo la hoja verde, jengibre, ciboulette y hierbas.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🍳 Para que la prueba salga limpia</div>
+      <div class="tip"><span class="tip-icon">🥄</span>Preparaciones <b>simples</b>: hervido, plancha u horno, con aceite de oliva y hierbas.</div>
+      <div class="tip"><span class="tip-icon">🏷</span>Leé <b>etiquetas</b>: inulina, fructooligosacáridos, jarabe de maíz de alta fructosa, sorbitol, manitol, xilitol y maltitol suman FODMAP sin que se note.</div>
+      <div class="tip"><span class="tip-icon">💧</span>Mantené la <b>hidratación</b> y los horarios de comida estables durante todo el protocolo.</div>
+      <div class="tip"><span class="tip-icon">🚶</span>Movimiento diario suave: ayuda al tránsito y baja la sensación de hinchazón.</div>
+      <div class="tip"><span class="tip-icon">😴</span>Dormir bien y bajar el estrés cambia mucho los síntomas: si la semana viene difícil, avisá antes de sacar conclusiones.</div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g-sintomas">
+    <div class="card">
+      <div class="card-title">🩺 Qué mirar en cada prueba</div>
+      <div class="tip"><span class="tip-icon">🎈</span><b>Distensión e hinchazón</b> — sensación de panza inflada, ropa que aprieta.</div>
+      <div class="tip"><span class="tip-icon">💨</span><b>Gases</b> — cantidad y olor distinto a lo habitual.</div>
+      <div class="tip"><span class="tip-icon">😣</span><b>Dolor o retorcijones</b> — dónde y cuánto duró.</div>
+      <div class="tip"><span class="tip-icon">🚽</span><b>Cambios en el baño</b> — diarrea, constipación, urgencia.</div>
+      <div class="tip"><span class="tip-icon">🤢</span><b>Náuseas o reflujo</b> — sobre todo si aparecen poco después de comer.</div>
+      <div class="tip"><span class="tip-icon">😵</span><b>Extras</b> — cansancio, dolor de cabeza, niebla mental: también se anotan.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🎯 Cómo elegir la carita</div>
+      <div class="dose-step"><div class="dose-n d-ok">🙂</div><div><div class="dose-txt">Sin síntomas</div><div class="dose-meta">Nada distinto a un día normal. Podés avanzar a la porción siguiente.</div></div></div>
+      <div class="dose-step"><div class="dose-n d-mild">😐</div><div><div class="dose-txt">Molestias leves</div><div class="dose-meta">Algo se notó pero pudiste seguir con tu día. Se puede probar la porción siguiente con atención.</div></div></div>
+      <div class="dose-step"><div class="dose-n d-bad">🙁</div><div><div class="dose-txt">Síntomas marcados</div><div class="dose-meta">Te condicionó el día. Cortá la prueba de ese grupo y volvé a la base baja en FODMAP.</div></div></div>
+      <div class="warn-box" style="margin-top:12px">🕐 Los síntomas pueden aparecer hasta 24–48 h después. Si tuviste una reacción tardía, anotala en las notas de la semana.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">📞 Cuándo consultar antes de seguir</div>
+      <div class="tip"><span class="tip-icon">🩸</span>Sangre en la materia fecal.</div>
+      <div class="tip"><span class="tip-icon">⚖️</span>Pérdida de peso sin explicación.</div>
+      <div class="tip"><span class="tip-icon">🤒</span>Fiebre, vómitos repetidos o dolor intenso que no cede.</div>
+      <div class="tip"><span class="tip-icon">😰</span>Si el protocolo te está generando mucha ansiedad con la comida.</div>
+    </div>
+  </div>
+
+  <div class="gsec" id="g-despues">
+    <div class="card">
+      <div class="card-title">🌱 Y cuando termina, ¿qué?</div>
+      <div class="mpstep"><div class="stepn">1</div><div><div class="steptitle">Volvés lo que tolerás</div><div class="stepdesc">Todo lo que salió con carita verde vuelve a tu alimentación habitual, sin restricción.</div></div></div>
+      <div class="mpstep"><div class="stepn">2</div><div><div class="steptitle">Ajustás cantidades</div><div class="stepdesc">Lo que dio molestias solo en la porción grande no se elimina: se usa en la cantidad que sí te sentó bien.</div></div></div>
+      <div class="mpstep"><div class="stepn">3</div><div><div class="steptitle">Reintentás más adelante</div><div class="stepdesc">La tolerancia cambia. Los grupos que no pasaron se pueden volver a probar en unos meses.</div></div></div>
+      <div class="mpstep"><div class="stepn">4</div><div><div class="steptitle">Dieta lo más amplia posible</div><div class="stepdesc">El objetivo final es comer variado: la variedad cuida tu microbiota mejor que cualquier restricción.</div></div></div>
+    </div>
+    <div class="card">
+      <div class="card-title">💚 Recordatorio</div>
+      <div class="tip"><span class="tip-icon">🧩</span>Una mala semana no arruina el proceso. Se repite el grupo y listo.</div>
+      <div class="tip"><span class="tip-icon">📤</span>Antes de cada consulta, exportá el PDF desde <b>Resultados</b> y compartilo.</div>
+      <div class="tip"><span class="tip-icon">🤝</span>Cualquier duda en el camino, preguntá: es mejor ajustar que abandonar.</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /main -->
+<div id="toast"></div>
+<script>
+// ══════════════════════════════
+// CONFIG  (lo único que se edita por paciente)
+// ══════════════════════════════
+const PATIENT  = 'Agustina';
+const PROF     = 'Plan de reintroducción personalizado';
+const FB_URL   = 'https://agustina-salatino-default-rtdb.firebaseio.com/';
+const FB_PATH  = 'agustina_salatino/datos';
+const LS_KEY   = 'fodmap_agustina_v1';
+
+// ══════════════════════════════
+// PROTOCOLO · 7 semanas
+// ══════════════════════════════
+const P=[
+  {n:1,food:'Manzana o Pera',short:'Manzana / Pera',group:'Sorbitol + Fructosa',icon:'🍎',ci:1,
+   doses:['¼ de unidad','½ unidad','1 unidad entera'],
+   tip:'Elegí una sola de las dos frutas y mantenela los 3 días. Cruda, con cáscara, y siempre en el mismo momento del día.'},
+  {n:2,food:'Palta, durazno, damasco, ciruela o cereza',short:'Palta / Durazno / Ciruela',group:'Sorbitol (polioles)',icon:'🥑',ci:2,
+   doses:['¼ de unidad','½ unidad','1 unidad entera'],
+   tip:'Una sola fruta de la lista para toda la semana. Si elegís cereza, tomá ¼ = 3 unidades, ½ = 6 y entera = 10 aprox.'},
+  {n:3,food:'Cebolla cocida',short:'Cebolla',group:'Fructanos (vegetales)',icon:'🧅',ci:0,
+   doses:['¼ de cebolla','½ cebolla','1 cebolla entera'],
+   tip:'Siempre cocida (hervida, al horno o salteada) y sin agregar ajo. Es uno de los grupos que más síntomas suele dar: andá tranquila.'},
+  {n:4,food:'Trigo · fideos con aceite de oliva',short:'Trigo (fideos)',group:'Fructanos (cereales)',icon:'🍝',ci:3,
+   doses:['¼ de plato','½ plato','1 plato'],
+   tip:'Fideos de trigo comunes, solo con aceite de oliva, sal y queso duro si querés. Sin salsa, sin cebolla y sin ajo.'},
+  {n:5,food:'Legumbres',short:'Legumbres',group:'Galactanos (GOS)',icon:'🫘',ci:4,
+   doses:['2 a 3 cucharadas','¼ de plato','½ plato'],
+   tip:'Lentejas, garbanzos o porotos: una sola opción. Remojar 12–24 h, tirar el agua y cocinar bien. Podés pasarlas por prensapuré si te resultan más pesadas.'},
+  {n:6,food:'Lactosa · yogur natural griego sin azúcar o reducido en lactosa',short:'Lactosa (yogur)',group:'Lactosa',icon:'🥛',ci:2,
+   doses:['¼ de pote','½ pote','1 pote entero'],
+   tip:'Yogur natural sin azúcar (griego) o reducido en lactosa. Sin fruta agregada, sin miel y sin cereales.'},
+  {n:7,food:'Miel',short:'Miel',group:'Fructosa',icon:'🍯',ci:3,optional:true,
+   doses:['1 cucharada','2 cucharadas'],
+   tip:'Semana opcional: se hace solo si tu nutricionista lo indica. Miel sola, en una infusión tibia o sobre una tostada sin trigo.'},
+];
+const SYMPTOMS=['Hinchazón','Gases','Dolor abdominal','Retorcijones','Diarrea','Constipación','Urgencia','Ruidos intestinales','Náuseas','Reflujo','Cansancio','Dolor de cabeza'];
+const TOL={ok:{lbl:'Sin síntomas',cls:'ok',sym:'✓'},mild:{lbl:'Leves',cls:'mild',sym:'~'},bad:{lbl:'Marcados',cls:'bad',sym:'✕'}};
+const TOTAL_DOSES=P.reduce((a,w)=>a+w.doses.length,0);
+
+// ══════════════════════════════
+// STATE
+// ══════════════════════════════
+let S={start:null,weeks:{},openWk:{},view:0};
+
+function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(S))}catch(e){} fbSave();}
+function load(){try{const r=localStorage.getItem(LS_KEY);if(r)S={...S,...JSON.parse(r)}}catch(e){}}
+let soonTimer;
+function saveSoon(){clearTimeout(soonTimer);soonTimer=setTimeout(save,700);}
+function wk(wi){if(!S.weeks[wi])S.weeks[wi]={d:{},wash:{},notes:''};if(!S.weeks[wi].d)S.weeks[wi].d={};if(!S.weeks[wi].wash)S.weeks[wi].wash={};return S.weeks[wi];}
+function day(wi,di){const w=wk(wi);if(!w.d[di])w.d[di]={tol:null,syms:[],notes:''};if(!w.d[di].syms)w.d[di].syms=[];return w.d[di];}
+
+// ══════════════════════════════
+// FECHAS
+// ══════════════════════════════
+const MONTHS=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+function isoToday(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+function isoAdd(iso,n){const [y,m,d]=iso.split('-').map(Number);const dt=new Date(y,m-1,d+n);return `${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,'0')}-${String(dt.getDate()).padStart(2,'0')}`;}
+function fmtShort(iso){if(!iso)return'';const [y,m,d]=iso.split('-');return `${parseInt(d)} ${MONTHS[parseInt(m)-1]}`;}
+function fmtLong(iso){if(!iso)return'';const [y,m,d]=iso.split('-');return `${parseInt(d)} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][parseInt(m)-1]} de ${y}`;}
+function dayISO(wi,di){if(!S.start)return null;return isoAdd(S.start,wi*7+(di-1));}
+function daysSinceStart(){if(!S.start)return null;const [y,m,d]=S.start.split('-').map(Number);const s=new Date(y,m-1,d);const t=new Date();t.setHours(0,0,0,0);return Math.floor((t-s)/86400000);}
+function currentWeekIdx(){
+  const ds=daysSinceStart();
+  if(ds===null||ds<0)return null;
+  const w=Math.floor(ds/7);
+  return w>P.length-1?null:w;
+}
+function firstOpenWeek(){
+  for(let i=0;i<P.length;i++){const v=verdict(i);if(v.state==='pending'||v.state==='progress')return i;}
+  return P.length-1;
+}
+
+// ══════════════════════════════
+// TABS
+// ══════════════════════════════
+function showTab(id,btn){
+  document.querySelectorAll('.section').forEach(s=>{s.classList.remove('active');s.style.display='none';s.setAttribute('hidden','');});
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  const sec=document.getElementById('sec-'+id);
+  sec.classList.add('active');sec.style.display='block';sec.removeAttribute('hidden');
+  btn.classList.add('active');
+  if(id==='registro')buildRegistro();
+  if(id==='resultados')buildResultados();
+  if(id==='plan')buildWeekList();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function showGtab(id,btn){
+  document.querySelectorAll('.gsec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.gtab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');btn.classList.add('active');
+}
+function toggleColl(bid,aid){
+  const b=document.getElementById(bid),a=document.getElementById(aid);
+  b.classList.toggle('open');if(a)a.classList.toggle('open');
+}
+
+// ══════════════════════════════
+// FECHA DE INICIO
+// ══════════════════════════════
+function saveStart(){
+  const v=document.getElementById('start-input').value;
+  if(!v){toast('⚠️ Elegí una fecha');return;}
+  S.start=v;save();renderStart();buildWeekList();updateProgress();
+  toast('✅ Fecha de inicio guardada');
+}
+function editStart(){
+  document.getElementById('start-display').style.display='none';
+  document.getElementById('start-input').parentElement.parentElement.style.display='flex';
+  document.getElementById('start-input').value=S.start||isoToday();
+}
+function renderStart(){
+  const row=document.getElementById('start-input').parentElement.parentElement;
+  const disp=document.getElementById('start-display');
+  if(S.start){
+    row.style.display='none';
+    disp.style.display='flex';
+    const end=isoAdd(S.start,P.length*7-1);
+    document.getElementById('start-val').textContent=`Inicio ${fmtShort(S.start)} · fin estimado ${fmtShort(end)}`;
+  }else{
+    row.style.display='flex';disp.style.display='none';
+    document.getElementById('start-input').value=isoToday();
+  }
+}
+
+// ══════════════════════════════
+// VEREDICTO POR SEMANA
+// ══════════════════════════════
+function verdict(wi){
+  const w=P[wi],d=(S.weeks[wi]&&S.weeks[wi].d)||{};
+  const tols=w.doses.map((_,i)=>(d[i+1]&&d[i+1].tol)||null);
+  const done=tols.filter(Boolean).length;
+  if(!done)return{state:'pending',label:w.optional?'Opcional':'Pendiente',cls:w.optional?'b-opt':'b-pending',txt:'Todavía sin registrar.',color:'#c3cec3'};
+  const iBad=tols.indexOf('bad'),iMild=tols.indexOf('mild');
+  if(iBad===0)return{state:'no',label:'No tolerado',cls:'b-no',txt:'Ya con la porción chica aparecieron síntomas marcados. Se suspende y se reintenta más adelante.',color:'#c96a5f'};
+  if(iBad>0)return{state:'no',label:'Tolerancia parcial',cls:'b-partial',txt:`Síntomas marcados con ${w.doses[iBad].toLowerCase()}. Tu límite quedó en ${w.doses[iBad-1].toLowerCase()}.`,color:'#d99b24'};
+  if(done<w.doses.length)return{state:'progress',label:`${done}/${w.doses.length} porciones`,cls:'b-progress',txt:'Semana en curso.',color:'#2d5c9e'};
+  if(iMild===0)return{state:'partial',label:'Tolerancia baja',cls:'b-partial',txt:'Molestias leves desde la porción chica. Conviene usarlo en cantidades pequeñas y espaciadas.',color:'#d99b24'};
+  if(iMild>0)return{state:'partial',label:'Tolera con límite',cls:'b-partial',txt:`Molestias leves con ${w.doses[iMild].toLowerCase()}. Podés incluirlo hasta ${w.doses[iMild-1].toLowerCase()}.`,color:'#d99b24'};
+  return{state:'ok',label:'Bien tolerado',cls:'b-ok',txt:'Las tres porciones sin síntomas. Vuelve libremente a tu alimentación.',color:'#3fa05c'};
+}
+
+// ══════════════════════════════
+// PROGRESO
+// ══════════════════════════════
+function doneDoses(){let n=0;P.forEach((w,wi)=>{const d=(S.weeks[wi]&&S.weeks[wi].d)||{};w.doses.forEach((_,i)=>{if(d[i+1]&&d[i+1].tol)n++;});});return n;}
+function progressMsg(pct){
+  if(pct===0)return'¡Arrancamos! 🌱';
+  if(pct<=25)return'Primeros pasos 💪';
+  if(pct<=50)return'Vas muy bien 🙌';
+  if(pct<=75)return'Más de la mitad 🌿';
+  if(pct<100)return'Última etapa ⭐';
+  return'¡Protocolo completo! 🎉';
+}
+function updateProgress(){
+  const pct=Math.round(doneDoses()/TOTAL_DOSES*100);
+  const circ=document.getElementById('prog-circle');
+  if(circ)circ.style.strokeDashoffset=251.2*(1-pct/100);
+  const t=document.getElementById('prog-pct-text');if(t)t.textContent=pct+'%';
+  const m=document.getElementById('prog-msg');if(m)m.textContent=progressMsg(pct);
+  const cw=currentWeekIdx(),idx=cw!==null?cw:firstOpenWeek();
+  const w=P[idx];
+  const mt=document.getElementById('prog-meta-title');
+  const mx=document.getElementById('prog-meta-text');
+  if(mt)mt.textContent=`Semana ${w.n} · ${w.short}`;
+  if(mx){
+    if(!S.start)mx.textContent='Cargá la fecha de inicio para ver en qué día vas';
+    else{
+      const ds=daysSinceStart();
+      if(ds<0)mx.textContent=`Empieza el ${fmtShort(S.start)}`;
+      else{
+        const dw=(ds%7)+1;
+        mx.textContent=dw<=w.doses.length?`Hoy es el día ${dw}: ${w.doses[dw-1].toLowerCase()}`:`Día ${dw} de la semana · dieta baja en FODMAP`;
+      }
+    }
+  }
+  const badge=document.getElementById('plan-total-badge');
+  if(badge){const fin=P.filter((_,i)=>['ok','partial','no'].includes(verdict(i).state)).length;badge.textContent=`${fin} / ${P.length}`;}
+}
+
+// ══════════════════════════════
+// PLAN · listado de semanas
+// ══════════════════════════════
+function faceSVG(kind){
+  const base='<svg class="tol-face" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.3"/><circle cx="9" cy="9.9" r=".95" fill="currentColor" stroke="none"/><circle cx="15" cy="9.9" r=".95" fill="currentColor" stroke="none"/>';
+  const mouth={ok:'<path d="M8.4 14.4c.9 1.5 2.1 2.1 3.6 2.1s2.7-.6 3.6-2.1"/>',
+               mild:'<path d="M8.7 15.2h6.6"/>',
+               bad:'<path d="M8.4 16.4c.9-1.5 2.1-2.1 3.6-2.1s2.7.6 3.6 2.1"/>'}[kind];
+  return base+mouth+'</svg>';
+}
+function buildWeekList(){
+  const el=document.getElementById('week-list');if(!el)return;
+  const cur=currentWeekIdx();
+  let html='';
+  P.forEach((w,wi)=>{
+    const v=verdict(wi),open=!!S.openWk[wi],isNow=cur===wi;
+    const d=(S.weeks[wi]&&S.weeks[wi].d)||{};
+    html+=`<div class="wk-row${isNow?' is-now':''}">
+      <div class="wk-hdr" onclick="toggleWk(${wi})">
+        <div class="wk-icon ci-${w.ci}">${w.icon}</div>
+        <div class="wk-info">
+          <div class="wk-num">Semana ${w.n}${w.optional?' · opcional':''}</div>
+          <div class="wk-food">${w.short}</div>
+          <div class="wk-group">${w.group}</div>
+        </div>
+        <div class="wk-right">
+          ${isNow?'<span class="now-pill">Ahora</span>':''}
+          <span class="badge ${v.cls}">${v.label}</span>
+          <span class="wk-chevron${open?' open':''}">▶</span>
+        </div>
+      </div>
+      <div class="wk-body${open?' open':''}">
+        <div class="wk-tip">${w.tip}</div>`;
+    w.doses.forEach((dose,i)=>{
+      const di=i+1,rec=d[di],cls=rec&&rec.tol?' d-'+TOL[rec.tol].cls:'';
+      const dt=dayISO(wi,di);
+      html+=`<div class="dose-step">
+        <div class="dose-n${cls}">${rec&&rec.tol?TOL[rec.tol].sym:di}</div>
+        <div>
+          <div class="dose-day">Día ${di}${dt?' · '+fmtShort(dt):''}</div>
+          <div class="dose-txt">${dose}</div>
+          ${rec&&rec.tol?`<div class="dose-meta">${TOL[rec.tol].lbl}${rec.syms&&rec.syms.length?' — '+rec.syms.join(' · '):''}</div>`:''}
+        </div></div>`;
+    });
+    const w4=w.doses.length+1;
+    html+=`<div class="wash-box">
+        <div class="wash-lbl">Días ${w4} a 7 · dieta baja en FODMAP</div>
+        <div class="wash-txt">${v.state==='pending'?'Lavado antes del próximo grupo.':v.txt}</div>
+      </div>
+      <button class="btn btn-primary btn-block btn-sm" style="margin-top:11px" onclick="goWeek(${wi})">Registrar esta semana →</button>
+      </div></div>`;
+  });
+  el.innerHTML=html;
+  updateProgress();
+}
+function toggleWk(wi){S.openWk[wi]=!S.openWk[wi];save();buildWeekList();}
+function goWeek(wi){
+  S.view=wi;save();
+  const btn=document.querySelectorAll('.tab')[1];
+  showTab('registro',btn);
+}
+
+// ══════════════════════════════
+// REGISTRO
+// ══════════════════════════════
+function navWeek(delta){
+  const n=S.view+delta;
+  if(n<0||n>P.length-1)return;
+  S.view=n;save();buildRegistro();
+}
+function buildRegistro(){
+  const wi=Math.min(Math.max(S.view||0,0),P.length-1);
+  const w=P[wi],W=wk(wi);
+  document.getElementById('wknav-t').textContent=`Semana ${w.n}${w.optional?' · opcional':''}`;
+  document.getElementById('wknav-s').textContent=w.short;
+  const s=dayISO(wi,1),e=s?isoAdd(s,6):null;
+  document.getElementById('wknav-d').textContent=s?`${fmtShort(s)} al ${fmtShort(e)}`:w.group;
+  document.getElementById('wk-prev').disabled=wi===0;
+  document.getElementById('wk-next').disabled=wi===P.length-1;
+
+  document.getElementById('reg-tip').innerHTML=
+    `<div class="card"><div class="card-title">${w.icon} ${w.food}</div>
+     <div style="font-size:12.5px;color:var(--text-mid);line-height:1.6">${w.tip}</div>
+     <div style="margin-top:11px"><span class="badge ${verdict(wi).cls}" id="reg-badge">${verdict(wi).label}</span></div></div>`;
+
+  let html='';
+  w.doses.forEach((dose,i)=>{
+    const di=i+1,rec=day(wi,di),dt=dayISO(wi,di);
+    const cls=rec.tol?' done-'+TOL[rec.tol].cls:'';
+    html+=`<div class="dcard${cls}" data-wi="${wi}" data-di="${di}">
+      <div class="dcard-hdr">
+        <div>
+          <div class="dcard-day">Día ${di} · porción ${['chica','mediana','grande'][i]||'extra'}</div>
+          <div class="dcard-dose">${dose}</div>
+          ${dt?`<div class="dcard-date">${fmtLong(dt)}</div>`:''}
+        </div>
+      </div>
+      <div class="dcard-body">
+        <div class="slabel">¿Cómo te sentiste?</div>
+        <div class="tol-row">
+          ${['ok','mild','bad'].map(k=>`<button class="tol-btn${rec.tol===k?' sel-'+TOL[k].cls:''}" data-k="${k}" onclick="setTol(${wi},${di},'${k}')">${faceSVG(k)}<span class="tol-lbl">${TOL[k].lbl}</span></button>`).join('')}
+        </div>
+        <div class="slabel" style="margin-top:15px">Síntomas</div>
+        <div class="sym-grid">
+          ${SYMPTOMS.map((sy,si)=>`<button class="sym-chip${rec.syms.includes(sy)?' on':''}" onclick="toggleSym(${wi},${di},${si},this)">${sy}</button>`).join('')}
+        </div>
+        <div class="slabel" style="margin-top:15px">Notas del día</div>
+        <textarea class="notes-area" data-wi="${wi}" data-di="${di}" oninput="saveDayNotes(this)" placeholder="A qué hora lo comiste, cuánto tardaron en aparecer los síntomas, cuánto duraron...">${rec.notes||''}</textarea>
+      </div></div>`;
+  });
+  document.getElementById('reg-days').innerHTML=html;
+
+  const first=w.doses.length+1;
+  let wd='';
+  for(let d=first;d<=7;d++){
+    const on=!!W.wash[d];
+    wd+=`<button class="wash-day${on?' on':''}" onclick="toggleWash(${wi},${d},this)"><div class="wd-n">Día ${d}</div><div class="wd-c">✓</div></button>`;
+  }
+  document.getElementById('wash-days').innerHTML=wd;
+  document.getElementById('wk-notes').value=W.notes||'';
+  updateProgress();
+}
+function setTol(wi,di,k){
+  const rec=day(wi,di);
+  rec.tol=rec.tol===k?null:k;
+  save();
+  const card=document.querySelector('.dcard[data-wi="'+wi+'"][data-di="'+di+'"]');
+  if(card){
+    card.className='dcard'+(rec.tol?' done-'+TOL[rec.tol].cls:'');
+    card.querySelectorAll('.tol-btn').forEach(b=>{
+      const bk=b.dataset.k;
+      b.className='tol-btn'+(rec.tol===bk?' sel-'+TOL[bk].cls:'');
+    });
+  }
+  const v=verdict(wi),bd=document.getElementById('reg-badge');
+  if(bd){bd.className='badge '+v.cls;bd.textContent=v.label;}
+  updateProgress();
+  if(rec.tol==='bad'&&di<P[wi].doses.length)toast('🙁 Anotado — no hace falta seguir con la porción siguiente');
+  else if(rec.tol)toast('✅ Registro guardado');
+}
+function toggleSym(wi,di,si,el){
+  const rec=day(wi,di),sy=SYMPTOMS[si],ix=rec.syms.indexOf(sy);
+  if(ix>=0)rec.syms.splice(ix,1);else rec.syms.push(sy);
+  if(el)el.classList.toggle('on',rec.syms.indexOf(sy)>=0);
+  save();
+}
+function saveDayNotes(el){
+  const rec=day(+el.dataset.wi,+el.dataset.di);
+  rec.notes=el.value;saveSoon();
+}
+function toggleWash(wi,d,el){
+  const W=wk(wi);W.wash[d]=!W.wash[d];
+  if(el)el.classList.toggle('on',!!W.wash[d]);
+  save();
+}
+function saveWeekNotes(){
+  const W=wk(Math.min(Math.max(S.view||0,0),P.length-1));
+  W.notes=document.getElementById('wk-notes').value;saveSoon();
+}
+
+// ══════════════════════════════
+// RESULTADOS
+// ══════════════════════════════
+function buildResultados(){
+  let ok=0,mild=0,bad=0;
+  P.forEach((w,wi)=>{const d=(S.weeks[wi]&&S.weeks[wi].d)||{};w.doses.forEach((_,i)=>{const t=d[i+1]&&d[i+1].tol;if(t==='ok')ok++;else if(t==='mild')mild++;else if(t==='bad')bad++;});});
+  document.getElementById('s-ok').textContent=ok;
+  document.getElementById('s-mild').textContent=mild;
+  document.getElementById('s-bad').textContent=bad;
+
+  // Matriz
+  let m='<table class="mtable"><thead><tr><th>Grupo</th><th>Chica</th><th>Media</th><th>Grande</th></tr></thead><tbody>';
+  P.forEach((w,wi)=>{
+    const d=(S.weeks[wi]&&S.weeks[wi].d)||{};
+    m+=`<tr><td style="width:45%"><div class="mt-wk">Semana ${w.n}</div><div class="mt-food">${w.short}</div></td>`;
+    for(let i=0;i<3;i++){
+      if(i>=w.doses.length){m+='<td><div class="mt-cell c-na">–</div></td>';continue;}
+      const t=d[i+1]&&d[i+1].tol;
+      m+=`<td><div class="mt-cell${t?' c-'+TOL[t].cls:''}">${t?TOL[t].sym:'·'}</div></td>`;
+    }
+    m+='</tr>';
+  });
+  m+='</tbody></table>';
+  document.getElementById('matrix').innerHTML=m;
+
+  // Veredictos
+  let v='';
+  P.forEach((w,wi)=>{
+    const r=verdict(wi);
+    v+=`<div class="verdict"><div class="v-dot" style="background:${r.color}"></div><div>
+      <div class="v-food">${w.short} <span style="font-weight:600;color:var(--text-light);font-size:11px">· ${w.group}</span></div>
+      <div class="v-txt"><b>${r.label}.</b> ${r.txt}</div></div></div>`;
+  });
+  document.getElementById('verdicts').innerHTML=v;
+
+  // Ranking de síntomas
+  const count={};
+  P.forEach((w,wi)=>{const d=(S.weeks[wi]&&S.weeks[wi].d)||{};Object.values(d).forEach(r=>{(r.syms||[]).forEach(sy=>{count[sy]=(count[sy]||0)+1;});});});
+  const rank=Object.entries(count).sort((a,b)=>b[1]-a[1]);
+  const rEl=document.getElementById('sym-ranking');
+  if(!rank.length)rEl.innerHTML='<div class="empty"><div class="ei">🌿</div><p>Todavía no hay síntomas registrados.<br>Ojalá siga así.</p></div>';
+  else{
+    const max=rank[0][1];
+    rEl.innerHTML=rank.map(([sy,n])=>`<div style="margin-bottom:9px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--navy);margin-bottom:4px"><span>${sy}</span><span style="color:var(--text-light);font-weight:600">${n}×</span></div>
+      <div style="height:7px;border-radius:99px;background:var(--silver-light);overflow:hidden"><div style="height:100%;width:${Math.round(n/max*100)}%;border-radius:99px;background:linear-gradient(90deg,#e0a86a,#c96a5f)"></div></div>
+    </div>`).join('');
+  }
+
+  // Detalle
+  let det='';
+  P.forEach((w,wi)=>{
+    const W=S.weeks[wi];if(!W)return;
+    const d=W.d||{};
+    const rows=w.doses.map((dose,i)=>{const r=d[i+1];if(!r||!r.tol)return'';
+      const dt=dayISO(wi,i+1);
+      return `<div class="dose-step"><div class="dose-n d-${TOL[r.tol].cls}">${TOL[r.tol].sym}</div><div>
+        <div class="dose-day">Día ${i+1}${dt?' · '+fmtShort(dt):''}</div>
+        <div class="dose-txt">${dose} — ${TOL[r.tol].lbl}</div>
+        ${r.syms&&r.syms.length?`<div class="dose-meta">${r.syms.join(' · ')}</div>`:''}
+        ${r.notes?`<div class="dose-meta" style="font-style:italic;margin-top:3px">"${r.notes}"</div>`:''}
+      </div></div>`;}).join('');
+    if(!rows&&!W.notes)return;
+    det+=`<div style="margin-bottom:14px">
+      <div style="font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--teal-dark);border-left:3px solid var(--gold);padding-left:9px;margin-bottom:6px">Semana ${w.n} · ${w.short}</div>
+      ${rows||'<div class="dose-meta" style="padding:6px 0">Sin porciones registradas.</div>'}
+      ${W.notes?`<div style="font-size:12px;color:var(--text-mid);background:var(--silver-light);border-radius:8px;padding:9px 11px;margin-top:8px;line-height:1.55">📝 ${W.notes}</div>`:''}
+    </div>`;
+  });
+  document.getElementById('detail-list').innerHTML=det||'<div class="empty"><div class="ei">📋</div><p>Cuando registres tus primeras porciones,<br>el detalle aparece acá.</p></div>';
+  updateProgress();
+}
+
+// ══════════════════════════════
+// PDF
+// ══════════════════════════════
+function clean(s){return String(s||'').replace(/[^\x00-\x7E\xC0-\xFF]/g,'').replace(/\s+/g,' ').trim();}
+function exportPDF(){
+  if(!doneDoses()){toast('\u26a0\ufe0f No hay registros todav\u00eda');return;}
+  if(!window.jspdf){toast('\u26a0\ufe0f Cargando PDF, intent\u00e1 de nuevo');return;}
+  const {jsPDF}=window.jspdf;
+  const doc=new jsPDF({orientation:'portrait',unit:'mm',format:'a4'});
+  const W=doc.internal.pageSize.getWidth(),H=doc.internal.pageSize.getHeight(),mg=14;
+  let y=mg;
+
+  doc.setFillColor(42,82,53);doc.rect(0,0,W,30,'F');
+  doc.setTextColor(255,255,255);
+  doc.setFontSize(17);doc.setFont('helvetica','bold');
+  doc.text(clean('Reintroduccion FODMAP - '+PATIENT),mg,12);
+  doc.setFontSize(9);doc.setFont('helvetica','normal');
+  doc.text(clean(PROF),mg,19);
+  doc.text('Generado: '+new Date().toLocaleDateString('es-AR',{day:'numeric',month:'long',year:'numeric'}),mg,25);
+  y=38;
+
+  let ok=0,mild=0,bad=0;
+  P.forEach((w,wi)=>{const d=(S.weeks[wi]&&S.weeks[wi].d)||{};w.doses.forEach((_,i)=>{const t=d[i+1]&&d[i+1].tol;if(t==='ok')ok++;else if(t==='mild')mild++;else if(t==='bad')bad++;});});
+  doc.setFillColor(237,245,240);doc.roundedRect(mg,y,W-mg*2,25,3,3,'F');
+  doc.setFontSize(11);doc.setFont('helvetica','bold');doc.setTextColor(42,82,53);
+  doc.text('Resumen del protocolo',mg+4,y+8);
+  doc.setFont('helvetica','normal');doc.setFontSize(9);doc.setTextColor(60,60,60);
+  doc.text('Porciones registradas: '+doneDoses()+' de '+TOTAL_DOSES,mg+4,y+14);
+  doc.text('Sin sintomas: '+ok+'    Leves: '+mild+'    Marcados: '+bad,mg+4,y+19);
+  doc.text(S.start?('Inicio: '+clean(fmtLong(S.start))):'Sin fecha de inicio cargada',mg+4,y+24);
+  y+=31;
+
+  // Tabla de conclusiones
+  doc.setFillColor(42,82,53);doc.rect(mg,y,W-mg*2,8,'F');
+  doc.setTextColor(255,255,255);doc.setFontSize(10);doc.setFont('helvetica','bold');
+  doc.text('CONCLUSION POR GRUPO',mg+3,y+5.5);y+=11;
+  const cw=[52,14,14,14,W-mg*2-94];
+  const cx=[mg,mg+52,mg+66,mg+80,mg+94];
+  const drawHdr=()=>{doc.setFillColor(220,235,225);doc.rect(mg,y,W-mg*2,7,'F');doc.setTextColor(42,82,53);doc.setFontSize(8);doc.setFont('helvetica','bold');
+    ['Grupo','Chica','Media','Grande','Resultado'].forEach((t,i)=>doc.text(t,cx[i]+2,y+5));y+=8;};
+  drawHdr();
+  P.forEach((w,wi)=>{
+    if(y>H-24){doc.addPage();y=mg;drawHdr();}
+    const d=(S.weeks[wi]&&S.weeks[wi].d)||{},r=verdict(wi);
+    const lines=doc.splitTextToSize(clean(r.label+'. '+r.txt),cw[4]-4);
+    const hRow=Math.max(9,4+lines.length*3.6);
+    if(wi%2===0){doc.setFillColor(248,252,249);doc.rect(mg,y,W-mg*2,hRow,'F');}
+    doc.setFontSize(8);doc.setFont('helvetica','bold');doc.setTextColor(35,60,42);
+    doc.text(clean('S'+w.n+' - '+w.short),cx[0]+2,y+5);
+    doc.setFont('helvetica','normal');doc.setFontSize(6.5);doc.setTextColor(120,130,120);
+    doc.text(clean(w.group),cx[0]+2,y+8.5);
+    for(let i=0;i<3;i++){
+      const bx=cx[i+1]+4,by=y+2.2;
+      if(i>=w.doses.length){doc.setTextColor(180,190,180);doc.setFontSize(8);doc.text('-',bx+1.5,by+4);continue;}
+      const t=d[i+1]&&d[i+1].tol;
+      const col=t==='ok'?[63,160,92]:t==='mild'?[217,155,36]:t==='bad'?[201,106,95]:null;
+      if(col){doc.setFillColor(...col);doc.roundedRect(bx-1,by,7,6,1.2,1.2,'F');doc.setTextColor(255,255,255);doc.setFontSize(7.5);doc.setFont('helvetica','bold');
+        doc.text(t==='ok'?'OK':t==='mild'?'~':'X',bx+(t==='mild'?1.6:0.6),by+4.2);}
+      else{doc.setDrawColor(205,220,208);doc.setLineWidth(0.4);doc.roundedRect(bx-1,by,7,6,1.2,1.2);}
+    }
+    doc.setFont('helvetica','normal');doc.setFontSize(7.5);doc.setTextColor(70,80,70);
+    doc.text(lines,cx[4]+2,y+4.5);
+    doc.setDrawColor(225,240,228);doc.setLineWidth(0.2);doc.line(mg,y+hRow,W-mg,y+hRow);
+    y+=hRow;
+  });
+
+  // Detalle por semana
+  y+=8;if(y>H-40){doc.addPage();y=mg;}
+  doc.setFillColor(42,82,53);doc.rect(mg,y,W-mg*2,8,'F');
+  doc.setTextColor(255,255,255);doc.setFontSize(10);doc.setFont('helvetica','bold');
+  doc.text('DETALLE DE CADA PRUEBA',mg+3,y+5.5);y+=12;
+
+  P.forEach((w,wi)=>{
+    const Wk=S.weeks[wi];if(!Wk)return;
+    const d=Wk.d||{};
+    const any=w.doses.some((_,i)=>d[i+1]&&d[i+1].tol);
+    if(!any&&!Wk.notes)return;
+    if(y>H-30){doc.addPage();y=mg;}
+    doc.setFontSize(9);doc.setFont('helvetica','bold');doc.setTextColor(42,82,53);
+    doc.text(clean('Semana '+w.n+' - '+w.food),mg,y);y+=5;
+    doc.setDrawColor(201,169,97);doc.setLineWidth(0.6);doc.line(mg,y-3.5,mg+3,y-3.5);
+    w.doses.forEach((dose,i)=>{
+      const r=d[i+1];if(!r||!r.tol)return;
+      if(y>H-22){doc.addPage();y=mg;}
+      const col=r.tol==='ok'?[63,160,92]:r.tol==='mild'?[217,155,36]:[201,106,95];
+      doc.setFillColor(...col);doc.rect(mg,y-2.6,2.2,4.4,'F');
+      doc.setFontSize(8);doc.setFont('helvetica','bold');doc.setTextColor(50,60,50);
+      const dt=dayISO(wi,i+1);
+      doc.text(clean('Dia '+(i+1)+(dt?' ('+fmtShort(dt)+')':'')+': '+dose+' - '+TOL[r.tol].lbl),mg+4,y+1);y+=4.4;
+      if(r.syms&&r.syms.length){doc.setFont('helvetica','normal');doc.setFontSize(7.5);doc.setTextColor(120,90,85);
+        doc.splitTextToSize(clean('Sintomas: '+r.syms.join(', ')),W-mg*2-6).forEach(l=>{if(y>H-18){doc.addPage();y=mg;}doc.text(l,mg+6,y+1);y+=3.6;});}
+      if(r.notes){doc.setFont('helvetica','italic');doc.setFontSize(7.5);doc.setTextColor(110,120,110);
+        doc.splitTextToSize(clean('"'+r.notes+'"'),W-mg*2-6).forEach(l=>{if(y>H-18){doc.addPage();y=mg;}doc.text(l,mg+6,y+1);y+=3.6;});}
+      y+=1.5;
+    });
+    if(Wk.notes){
+      if(y>H-22){doc.addPage();y=mg;}
+      doc.setFont('helvetica','normal');doc.setFontSize(7.5);doc.setTextColor(90,100,90);
+      doc.splitTextToSize(clean('Notas de la semana: '+Wk.notes),W-mg*2-4).forEach(l=>{if(y>H-18){doc.addPage();y=mg;}doc.text(l,mg+2,y+1);y+=3.6;});
+    }
+    y+=4;
+  });
+
+  const pages=doc.internal.getNumberOfPages();
+  for(let p=1;p<=pages;p++){
+    doc.setPage(p);doc.setFillColor(42,82,53);doc.rect(0,H-10,W,10,'F');
+    doc.setTextColor(255,255,255);doc.setFontSize(7.5);doc.setFont('helvetica','normal');
+    doc.text('Reintroduccion FODMAP',mg,H-3.5);
+    doc.text('Pag. '+p+'/'+pages,W-mg,H-3.5,{align:'right'});
+  }
+
+  const slug=PATIENT.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'');
+  const fname='reintroduccion_fodmap'+(slug&&slug!=='paciente'?'_'+slug:'')+'.pdf';
+  const pdfBlob=doc.output('blob');
+  const pdfFile=new File([pdfBlob],fname,{type:'application/pdf'});
+  if(navigator.canShare&&navigator.canShare({files:[pdfFile]})){
+    navigator.share({files:[pdfFile],title:'Reintroduccion FODMAP'}).catch(err=>{if(err.name!=='AbortError')abrirPDF(doc,fname);});
+  }else abrirPDF(doc,fname);
+}
+function abrirPDF(doc,fname){
+  try{
+    const uri=doc.output('datauristring');
+    const t=window.open();
+    if(t){
+      t.document.write('<html><head><title>Reintroduccion FODMAP</title></head><body style="margin:0">'+
+        '<embed width="100%" height="100%" src="'+uri+'" type="application/pdf">'+
+        '<p style="font-family:sans-serif;padding:20px">Si no se ve el PDF, <a href="'+uri+'" download="'+fname+'">toc\u00e1 aqu\u00ed para descargar</a></p></body></html>');
+      toast('✅ PDF abierto — compartilo desde ahí');
+    }else{
+      const url=URL.createObjectURL(doc.output('blob'));
+      const a=document.createElement('a');a.href=url;a.download=fname;
+      document.body.appendChild(a);a.click();
+      setTimeout(()=>{document.body.removeChild(a);URL.revokeObjectURL(url);},1000);
+      toast('📄 PDF descargado');
+    }
+  }catch(e){toast('⚠️ Error al generar PDF: '+e.message);}
+}
+
+// ══════════════════════════════
+// MODAL / TOAST
+// ══════════════════════════════
+function closeModal(){document.getElementById('modal-overlay').classList.remove('show');}
+function confirmReset(){
+  document.getElementById('modal-title').textContent='Reiniciar todo';
+  document.getElementById('modal-text').textContent='Se borran todas las porciones, síntomas y notas registradas. La fecha de inicio también. Esta acción no se puede deshacer.';
+  document.getElementById('modal-confirm').onclick=doReset;
+  document.getElementById('modal-overlay').classList.add('show');
+}
+function doReset(){
+  S={start:null,weeks:{},openWk:{},view:0};
+  save();closeModal();renderStart();buildWeekList();updateProgress();
+  toast('↺ Registro reiniciado');
+}
+let toastTimer;
+function toast(msg){
+  const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600);
+}
+
+// ══════════════════════════════
+// FIREBASE SYNC
+// ══════════════════════════════
+let fbDb=null,fbApp=null,fbSyncing=false;
+function fbUpdateStatus(state){
+  const el=document.getElementById('fb-status');if(!el)return;
+  const map={
+    local:{text:'Guardando en este dispositivo',cls:'fb-off'},
+    off:{text:'Conectado con tu nutricionista',cls:'fb-off'},
+    connecting:{text:'Conectando con tu nutricionista…',cls:'fb-connecting'},
+    ok:{text:'Conectado con tu nutricionista',cls:'fb-ok'},
+    error:{text:'Sin conexión — los datos se guardan igual',cls:'fb-error'},
+  };
+  const s=map[state]||map.off;
+  el.className='fb-status-pill '+s.cls;
+  const lbl=document.getElementById('fb-status-label');
+  if(lbl)lbl.textContent=s.text;
+}
+function typing(){const a=document.activeElement;return a&&(a.tagName==='TEXTAREA'||a.tagName==='INPUT');}
+function refreshAll(){
+  renderStart();buildWeekList();updateProgress();
+  if(document.getElementById('sec-registro').classList.contains('active')&&!typing())buildRegistro();
+  if(document.getElementById('sec-resultados').classList.contains('active'))buildResultados();
+}
+function fbInit(){
+  if(!FB_URL){fbUpdateStatus('local');return;}
+  try{
+    if(!fbApp)fbApp=firebase.initializeApp({databaseURL:FB_URL},'agustina');
+    fbDb=firebase.database(fbApp);
+    fbUpdateStatus('connecting');
+    fbDb.ref(FB_PATH).once('value').then(snap=>{
+      const remote=snap.val();
+      if(remote){S={...S,...remote};try{localStorage.setItem(LS_KEY,JSON.stringify(S))}catch(e){} refreshAll();}
+      fbUpdateStatus('ok');
+      fbDb.ref(FB_PATH).on('value',s2=>{
+        const r=s2.val();
+        if(!r||fbSyncing)return;
+        const merged={...S,...r};
+        if(JSON.stringify(merged)===JSON.stringify(S))return;   // eco de nuestro propio guardado
+        S=merged;
+        try{localStorage.setItem(LS_KEY,JSON.stringify(S))}catch(e){}
+        refreshAll();
+      });
+    }).catch(e=>{fbUpdateStatus('error');console.error('FB load error:',e);});
+  }catch(e){fbUpdateStatus('error');console.error('FB init error:',e);}
+}
+function fbSave(){
+  if(!fbDb)return;
+  fbSyncing=true;fbUpdateStatus('ok');
+  fbDb.ref(FB_PATH).set(S).then(()=>{fbSyncing=false;fbUpdateStatus('ok');})
+    .catch(e=>{fbSyncing=false;fbUpdateStatus('error');console.error('FB save error:',e);});
+}
+
+// ══════════════════════════════
+// INIT
+// ══════════════════════════════
+load();
+document.getElementById('hdr-name').textContent=PATIENT;
+if(S.view===undefined||S.view===null)S.view=0;
+const _cw=currentWeekIdx();
+if(_cw!==null)S.view=_cw;
+renderStart();
+buildWeekList();
+updateProgress();
+fbInit();
+</script>
+</body>
+</html>
